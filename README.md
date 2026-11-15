@@ -2,6 +2,8 @@
 
 Backend / Full-Stack Developer portföy sitesi.
 Canlı: **[allenvb-websayfasi.vercel.app](https://allenvb-websayfasi.vercel.app/)**
+Buradan demoya ulaşabilirsiniz.
+
 
 Bağımlılıksız, tek sayfalık (SPA) statik site. Derleme adımı yok — dosyalar
 olduğu gibi servis edilir.
