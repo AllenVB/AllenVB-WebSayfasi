@@ -31,6 +31,13 @@ const GH = {
         'BizimSite',
         'AllenVB-WebSayfasi',
         // diğer seçilenler
+        's2000Coaching',
+        'Mobile-Coaching',
+        'SinavPanel',
+        'Pick-to-Light',
+        'RouteWise',
+        'Mobiliz-Api-Gateway',
+        'Balkovan',
         'n8n_News',
         'TraveLog',
         'SmartHomeSecurity-VeriTaban-',
@@ -97,6 +104,73 @@ const PROJECT_META = {
         desc: {
             tr: 'Şu an baktığınız site. Bağımlılıksız hash router, canlı GitHub verisi, katkı ısı haritası ve gerçek zamanlı ziyaret analitiği içeren tek sayfa uygulaması.',
             en: "The site you are looking at. A single-page application with a dependency-free hash router, live GitHub data, a contribution heatmap and project detail pages rendered from README files."
+        }
+    },
+    's2000Coaching': {
+        title: { tr: "S2000 Coaching — Online Fitness Koçluğu", en: "S2000 Coaching — Online Fitness Coaching" },
+        icon: 'bi-heart-pulse',
+        live: 'https://s2000coaching.me',
+        released: { tr: 'Web + mobilde yayında', en: 'Live on web + mobile' },
+        tags: ['Java 21', 'Spring Boot 4', 'React 19', 'TypeScript', 'PostgreSQL', 'Liquibase'],
+        desc: {
+            tr: 'Gerçek danışanların kullandığı, doğrudan web sitesi (s2000coaching.me) ve mobil uygulama olarak yayınladığım online fitness ve beslenme koçluğu platformu. Paket satışı ve sipariş akışı, üye alanı (programlar, ölçümler, mesajlaşma), kalori/makro hesaplayıcıları ve koç yönetim paneli.',
+            en: "An online fitness and nutrition coaching platform used by real clients, which I shipped directly as a website (s2000coaching.me) and a mobile app. Package sales and checkout, a member area (programmes, measurements, messaging), calorie/macro calculators and a coach admin panel."
+        }
+    },
+    'Mobile-Coaching': {
+        title: { tr: "S2000 Coaching — Mobil Uygulama", en: "S2000 Coaching — Mobile App" },
+        icon: 'bi-phone',
+        live: 'https://s2000coaching.me',
+        released: { tr: 'Mobilde yayında', en: 'Live on mobile' },
+        tags: ['React Native', 'Expo', 'TypeScript', 'Expo Router'],
+        desc: {
+            tr: "S2000 Coaching'in öğrencilerin ve koçun telefondan kullandığı React Native / Expo uygulaması. Siteyle aynı sunucuyu paylaşır: antrenman ve beslenme planları, set bazında antrenman kaydı, koç–öğrenci mesajlaşma. Oturum iOS Keychain / Android Keystore'da saklanır.",
+            en: "The React Native / Expo app that S2000 Coaching's clients and coach use on their phones. It shares the website's server: training and nutrition plans, set-by-set workout logging and coach–client messaging. Sessions are kept in the iOS Keychain / Android Keystore."
+        }
+    },
+    'SinavPanel': {
+        title: { tr: "SınavPlan — Sınav & Gözetmen Planlama", en: "SınavPlan — Exam & Proctor Scheduling" },
+        icon: 'bi-calendar-check',
+        tags: ['Go', 'PostgreSQL', 'React', 'Docker', 'OpenAPI', 'Prometheus'],
+        desc: {
+            tr: 'DDO işe alım vaka çalışması olarak geliştirdiğim üniversite sınav planlama sistemi. Graf boyama ile sınav takvimi, salon yerleşimi, kopya önleyen oturma düzeni ve adil gözetmen ataması; çevrimdışı yoklama senkronu ve tek kullanımlık QR sınav kartı.',
+            en: "A university exam scheduling system built as a DDO hiring case study. Graph-colouring exam timetables, room allocation, anti-cheating seating plans and fair proctor assignment, plus offline attendance sync and single-use QR exam cards."
+        }
+    },
+    'Pick-to-Light': {
+        title: { tr: "Akıllı Depo — Pick-to-Light", en: "Smart Warehouse — Pick-to-Light" },
+        icon: 'bi-lightbulb',
+        tags: ['C#', 'ASP.NET Core', 'Next.js', 'PostgreSQL', 'MQTT', 'ESP32'],
+        desc: {
+            tr: 'Sipariş numarasına göre doğru kutuyu LED ile gösteren, operatör teyidiyle stoğu otomatik düşen ve yetersiz stokta alarm veren depo toplama sistemi. ASP.NET Core + SignalR backend, MQTT üzerinden ESP32 donanım haberleşmesi; Elektrik ve Yazılım Mühendisliği ortak projesi.',
+            en: "A warehouse picking system that lights the right bin by LED for each order, decrements stock on operator confirmation and raises an alarm on low stock. ASP.NET Core + SignalR back end and ESP32 hardware over MQTT; a joint Electrical and Software Engineering project."
+        }
+    },
+    'RouteWise': {
+        title: { tr: "RouteWise — Dinamik Rota Optimizasyonu", en: "RouteWise — Dynamic Route Optimisation" },
+        icon: 'bi-signpost-split',
+        tags: ['Java 21', 'Spring Boot', 'Python', 'FastAPI', 'React', 'PostGIS'],
+        desc: {
+            tr: 'Kargo dağıtımında yakıt, zaman ve araç maliyetini düşürmeyi hedefleyen dinamik rota ve filo optimizasyon sistemi. Kapasiteli araç rotalama (CVRP) için hazır çözücü yerine kendi algoritması: Clarke-Wright, yerel arama ve simulated annealing. Geliştirme aşamasında.',
+            en: "A dynamic route and fleet optimisation system aimed at cutting fuel, time and vehicle costs in parcel delivery. Its own capacitated vehicle routing (CVRP) algorithm instead of an off-the-shelf solver: Clarke-Wright, local search and simulated annealing. In development."
+        }
+    },
+    'Mobiliz-Api-Gateway': {
+        title: 'YS Bridge — API Gateway',
+        icon: 'bi-hdd-network',
+        tags: ['Java', 'Spring Boot', 'Gradle', 'YAML', 'JaCoCo'],
+        desc: {
+            tr: "Mobiliz için eski Yetkili Servis API'sinin önüne yazdığım gateway. Türkçe ve tutarsız alan adlarını İngilizce bir sözleşmeye çevirir, her yanıta 201 dönen API'ye anlamlı HTTP durumları kazandırır. Çeviri kodda değil YAML konfigürasyonunda durur.",
+            en: "A gateway I built for Mobiliz in front of the legacy Authorised Service API. It translates inconsistent Turkish field names into an English contract and gives truthful HTTP statuses to an API that answered 201 to everything. The translation lives in YAML configuration, not code."
+        }
+    },
+    'Balkovan': {
+        title: { tr: "Balkovan — Bal E-Ticaret", en: "Balkovan — Honey E-Commerce" },
+        icon: 'bi-bag-heart',
+        tags: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS', 'Prisma', 'PostgreSQL'],
+        desc: {
+            tr: 'Bal satışı için tasarlanmış e-ticaret platformu. Ürün kataloğu, sepet ve çok adımlı ödeme, sipariş takibi, üye hesabı ve stok yönetimli yönetim paneli; JSON-LD ve otomatik sitemap ile SEO.',
+            en: "An e-commerce platform built for selling honey. Product catalogue, cart and multi-step checkout, order tracking, member accounts and an admin panel with stock management; SEO via JSON-LD and an auto-generated sitemap."
         }
     },
     'n8n_News': {
@@ -372,6 +446,8 @@ const STRINGS = {
     projects_loading: { tr: "GitHub'dan çekiliyor…", en: 'Fetching from GitHub…' },
     filter_all: { tr: 'Tümü', en: 'All' },
     card_demo: { tr: 'Demo', en: 'Demo' },
+    card_live: { tr: 'Site', en: 'Website' },
+    pd_live: { tr: 'Siteyi Aç', en: 'Visit Website' },
     card_detail: { tr: 'Detay', en: 'Details' },
     pinned: { tr: 'Pinli', en: 'Pinned' },
 
@@ -668,7 +744,8 @@ function projectCardHTML(repo, isPinned) {
 
     return `
     <article class="card card-hover project-card reveal" data-lang="${esc(repo.lang || t('lang_other'))}">
-        ${isPinned ? `<span class="pin-flag">${t('pinned')}</span>` : ''}
+        ${isPinned ? `<span class="pin-flag">${t('pinned')}</span>`
+            : meta.released ? `<span class="pin-flag live-flag">${esc(L(meta.released))}</span>` : ''}
         <div class="pc-top">
             <div class="pc-icon"><i class="bi ${esc(icon)}"></i></div>
             <div class="pc-stats" style="margin-top:6px">
@@ -685,7 +762,7 @@ function projectCardHTML(repo, isPinned) {
             </span>
             <span class="pc-links">
                 ${demo ? `<a class="pc-demo" href="${esc(demo)}" target="_blank" rel="noopener">
-                    <i class="bi bi-box-arrow-up-right"></i> ${t('card_demo')}
+                    <i class="bi bi-box-arrow-up-right"></i> ${t(meta.live ? 'card_live' : 'card_demo')}
                 </a>` : ''}
                 <a class="pc-link" href="${esc(repo.url)}" target="_blank" rel="noopener" aria-label="GitHub deposu">
                     <i class="bi bi-github"></i>
@@ -699,9 +776,11 @@ function projectCardHTML(repo, isPinned) {
     </article>`;
 }
 
-// Depodaki `homepage` alanı canlı demo adresidir. Kendi alan adımıza dönenleri
-// gösterme — ziyaretçiyi zaten bulunduğu siteye yollamanın anlamı yok.
+// Yayındaki ürünler için PROJECT_META.live, yoksa depodaki `homepage` canlı adrestir.
+// Kendi alan adımıza dönenleri gösterme — ziyaretçiyi zaten bulunduğu siteye yollamanın anlamı yok.
 function demoUrl(repo) {
+    const live = PROJECT_META[repo.name]?.live;
+    if (live) return live;
     if (!repo.homepage) return null;
     try {
         const host = new URL(repo.homepage).hostname.replace(/^www\./, '');
@@ -960,6 +1039,7 @@ const PAGES = {
             <div style="flex:1;min-width:0">
                 <h1 class="pd-title">${esc(title)}</h1>
                 <p class="dim mono" style="font-size:12.5px;margin-top:4px">${esc(GH.user)}/${esc(name)}</p>
+                ${meta.released ? `<span class="badge" style="margin-top:12px"><span class="live-dot"></span> ${esc(L(meta.released))}</span>` : ''}
                 <div id="pd-meta" class="pd-meta"></div>
             </div>
         </div>
@@ -1650,7 +1730,7 @@ function initProjectDetail(name) {
             ${repo.stars ? `<span class="pc-lang"><i class="bi bi-star-fill"></i> ${repo.stars}</span>` : ''}
             <span class="pc-lang"><i class="bi bi-clock-history"></i> ${new Date(repo.updated).toLocaleDateString('tr-TR')}</span>`;
         $('#pd-actions').innerHTML = `
-            ${demo ? `<a class="btn btn-primary" href="${esc(demo)}" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> ${t('pd_demo')}</a>` : ''}
+            ${demo ? `<a class="btn btn-primary" href="${esc(demo)}" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> ${t(PROJECT_META[name]?.live ? 'pd_live' : 'pd_demo')}</a>` : ''}
             <a class="btn btn-ghost" href="${esc(repo.url)}" target="_blank" rel="noopener"><i class="bi bi-github"></i> ${t('pd_github')}</a>`;
     }).catch(() => { });
 

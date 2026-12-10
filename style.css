@@ -810,6 +810,8 @@ button { font: inherit; cursor: pointer; }
     color: #fff;
 }
 
+.pin-flag.live-flag { background: linear-gradient(135deg, rgba(16, 185, 129, .9), rgba(20, 184, 166, .85)); }
+
 .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
 
 .filter-btn {
